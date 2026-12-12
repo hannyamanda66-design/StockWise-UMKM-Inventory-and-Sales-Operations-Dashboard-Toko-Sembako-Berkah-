@@ -1,1 +1,4 @@
+com\stockwise\controller\ProductController.class
+com\stockwise\model\Product.class
 com\stockwise\StockWiseApplication.class
+com\stockwise\repository\ProductRepository.class
