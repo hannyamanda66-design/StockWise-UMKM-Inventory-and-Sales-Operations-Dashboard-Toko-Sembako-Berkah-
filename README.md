@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # StockWise — UMKM Inventory & Sales Operations Dashboard (Toko Sembako Berkah)
 
 Aplikasi *dashboard* operasional inventori dan penjualan untuk UMKM (Toko Sembako Berkah) yang dibangun menggunakan **Java 17**, **Spring Boot 3.3.5**, **Maven**, dan **MariaDB/MySQL**, serta dilengkapi *automated testing & build* melalui **GitHub Actions**.
@@ -28,7 +28,7 @@ Aplikasi *dashboard* operasional inventori dan penjualan untuk UMKM (Toko Sembak
 3. Jalankan pengujian dan *build* dengan Maven:
    ```bash
    mvn test
-=======
+
 # StockWise — UMKM Inventory & Sales Operations Dashboard (Toko Sembako Berkah)
 
 Aplikasi dashboard operasional inventori dan penjualan untuk UMKM (Toko Sembako Berkah) yang dibangun menggunakan Java 17, Spring Boot 3.3.5, Maven, dan MariaDB/MySQL, serta dilengkapi automated testing & build melalui GitHub Actions.
